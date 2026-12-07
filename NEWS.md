@@ -3,12 +3,13 @@
 * Preserve measure references in prose and tables when descriptions are absent or consist only of extracted response-scale information.
 
 ## LMTP reporting text
-* Added `methods.margotrs.*` and `results.margotrs.*` entries to
-  `inst/extdata/lmtp_boilerplate.json` covering the `margotrs 0.5.0` + `margot 1.5.0`
-  estimator overview, uncapped `trim = 1.00` primary plus pre-registered
-  side-by-side `trim = 0.99` companion capping narration, visual convention,
-  and four-way interpretation rubric (`confirmatory_yes`,
-  `suggestive_unresolved`, `leverage_fragile`, `no_reliable_evidence`).
+* Expanded and revised `methods.margotrs.*`, `results.margotrs.*`, `appendix.margotrs.*`,
+  and `appendix.declarations.nzavs.*` entries in `inst/extdata/lmtp_boilerplate.json`
+  in clear, unpacked, non-expert prose (covering target-trial censoring, plain and formal
+  identification, the `margotrs 0.5.0` + `margot 1.5.0` SDR estimator, primary untrimmed
+  `trim = 1.00` and secondary trimmed `trim = 0.99` reporting with E-values and E-value
+  confidence-interval bounds closest to the null, visual convention, four-way interpretation
+  rubric, NZAVS population-calibration weights, and standard declarations).
 * New shipped database `inst/extdata/lmtp_boilerplate.json` holds the
   standardised narration for longitudinal modified treatment policy reporting
   under the NZAVS-LMTP-v1 workflow, under `methods.lmtp.*` and `results.lmtp.*`

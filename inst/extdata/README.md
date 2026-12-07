@@ -15,12 +15,15 @@ A CSV file containing example measure definitions with the following fields:
 A JSON file showing how methods text can be organized hierarchically with template variables.
 
 ## lmtp_boilerplate.json
-A unified database (`methods` and `results` categories) holding the standardised
+A unified database (`methods`, `results`, and `appendix` categories) holding the standardised
 narration for longitudinal modified treatment policy reporting under both the
 R `lmtp` workflow (`methods.lmtp.*`, `results.lmtp.*`) and the `margotrs`
-workflow (`methods.margotrs.*`, `results.margotrs.*`, including uncapped
-`trim = 1.00` primary + side-by-side `trim = 0.99` companion reporting and the
-four-way interpretation rubric). Reporting software resolves entries by
+workflow (`methods.margotrs.*`, `results.margotrs.*`, `appendix.margotrs.*`,
+and `appendix.declarations.nzavs.*`, covering target-trial censoring,
+plain-language and formal identification, estimator overview, untrimmed
+`trim = 1.00` primary plus pre-registered side-by-side `trim = 0.99` secondary
+reporting with E-values, visual convention, four-way interpretation rubric,
+NZAVS population-calibration weights, and standard declarations). Reporting software resolves entries by
 dot-separated path — for example `methods.margotrs.capping_registration` or
 `results.margotrs.capping_reporting` — and substitutes realised values through
 the `{{variable}}` syntax, so that a registration, its reports, and any later
