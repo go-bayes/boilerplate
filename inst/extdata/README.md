@@ -16,12 +16,15 @@ A JSON file showing how methods text can be organized hierarchically with templa
 
 ## lmtp_boilerplate.json
 A unified database (`methods` and `results` categories) holding the standardised
-narration for longitudinal modified treatment policy reporting under the
-NZAVS-LMTP-v1 workflow. Reporting software resolves entries by dot-separated
-path — for example `methods.lmtp.density_ratio_report.upper_tail` — and
-substitutes realised values through the `{{variable}}` syntax, so that a
-registration, its reports, and any later manuscript speak identical language
-from one versioned source.
+narration for longitudinal modified treatment policy reporting under both the
+R `lmtp` workflow (`methods.lmtp.*`, `results.lmtp.*`) and the `margotrs`
+workflow (`methods.margotrs.*`, `results.margotrs.*`, including uncapped
+`trim = 1.00` primary + side-by-side `trim = 0.99` companion reporting and the
+four-way interpretation rubric). Reporting software resolves entries by
+dot-separated path — for example `methods.margotrs.capping_registration` or
+`results.margotrs.capping_reporting` — and substitutes realised values through
+the `{{variable}}` syntax, so that a registration, its reports, and any later
+manuscript speak identical language from one versioned source.
 
 Every string in this database is taken verbatim from the approved NZAVS-LMTP-v1
 registration; template variables replace registered or study-specific values
